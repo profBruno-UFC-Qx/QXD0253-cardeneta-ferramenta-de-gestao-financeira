@@ -32,6 +32,10 @@ O servidor local do frontend encaminha `/api` e `/uploads` para o Strapi em `htt
 
 ## :key: Credenciais de acesso para teste
 
+Acesse `http://localhost:1337/admin`:
+
+- **Admin Strapi:** `admin.strapi@caderneta.com` — senha `Admin123`
+
 Acesse `http://localhost:5500/login.html`:
 
 - **Gerente:** `gerente@caderneta.com` — senha `Caderneta123`
